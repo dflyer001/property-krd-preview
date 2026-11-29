@@ -1,0 +1,258 @@
+{
+  "demoOnly": true,
+  "notice": "No listing currently verified for publication or live availability",
+  "listings": [
+    {
+      "id": "E04",
+      "title": "Furnished apartment in Boulevard",
+      "city": "Erbil",
+      "project": "Boulevard",
+      "price": {
+        "amount": 225000,
+        "symbol": "$",
+        "iso": null,
+        "verified": false
+      },
+      "areaM2": 220,
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "sourceName": "Paya",
+      "sourceUrl": "https://paya-realestate.com/en/properties/furnished-apartment-sale-220-sqm-boulevard-77750",
+      "lastSeenAt": "2026-11-28",
+      "stage": "research",
+      "availability": "unverified",
+      "researchOnly": true
+    },
+    {
+      "id": "E05",
+      "title": "Furnished apartment in Park View",
+      "city": "Erbil",
+      "project": "Park View",
+      "price": {
+        "amount": 175000,
+        "symbol": "$",
+        "iso": null,
+        "verified": false
+      },
+      "areaM2": 183,
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "sourceName": "Paya",
+      "sourceUrl": "https://paya-realestate.com/en/properties/furnished-apartment-sale-183-sqm-park-view-78468",
+      "lastSeenAt": "2026-11-28",
+      "stage": "research",
+      "availability": "unverified",
+      "researchOnly": true
+    },
+    {
+      "id": "E02",
+      "title": "Apartment in Empire Wings",
+      "city": "Erbil",
+      "project": "Empire Wings",
+      "price": {
+        "amount": 155000,
+        "symbol": "USD",
+        "iso": "USD",
+        "verified": false
+      },
+      "areaM2": 184,
+      "bedrooms": 2,
+      "bathrooms": 3,
+      "sourceName": "Homele",
+      "sourceUrl": "https://homele.com/properties/apartment-21-99507",
+      "lastSeenAt": "2026-11-28",
+      "stage": "research",
+      "availability": "unverified",
+      "researchOnly": true
+    },
+    {
+      "id": "E01",
+      "title": "Apartment in Empire Square",
+      "city": "Erbil",
+      "project": "Empire Square",
+      "price": {
+        "amount": 142500,
+        "symbol": "USD",
+        "iso": "USD",
+        "verified": false
+      },
+      "areaM2": 150,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "sourceName": "Homele",
+      "sourceUrl": "https://homele.com/properties/spacious-modern-apartment-99611",
+      "lastSeenAt": "2026-11-28",
+      "stage": "research",
+      "availability": "unverified",
+      "researchOnly": true
+    },
+    {
+      "id": "OC01",
+      "title": "Apartment in Qaiwan City",
+      "city": "Sulaymaniyah",
+      "project": "Qaiwan City",
+      "price": {
+        "amount": 100000,
+        "symbol": "$",
+        "iso": null,
+        "verified": false
+      },
+      "areaM2": 180,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "sourceName": "Paya",
+      "sourceUrl": "https://paya-realestate.com/en/properties/apartment-sale-180-sqm-qaiwan-city-salim-street-78226",
+      "lastSeenAt": "2026-11-28",
+      "stage": "research",
+      "availability": "unverified",
+      "researchOnly": true
+    },
+    {
+      "id": "OC05",
+      "title": "Apartment in French City 1",
+      "city": "Duhok",
+      "project": "French City 1",
+      "price": {
+        "amount": 137500,
+        "symbol": "$",
+        "iso": null,
+        "verified": false
+      },
+      "areaM2": 205,
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "sourceName": "Paya",
+      "sourceUrl": "https://paya-realestate.com/en/properties/apartment-sale-205-sqm-french-city-1-75432",
+      "lastSeenAt": "2026-11-28",
+      "stage": "research",
+      "availability": "unverified",
+      "researchOnly": true
+    },
+    {
+      "id": "E03",
+      "title": "Apartment in Empire Square",
+      "city": "Erbil",
+      "project": "Empire Square",
+      "price": {
+        "amount": 150000,
+        "symbol": "USD",
+        "iso": "USD",
+        "verified": false
+      },
+      "areaM2": 140,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "sourceName": "Homele",
+      "sourceUrl": "https://homele.com/properties/spacious-apartment-for-sale-in-empire-square-99492",
+      "lastSeenAt": "2026-11-28",
+      "stage": "research",
+      "availability": "unverified",
+      "researchOnly": true
+    },
+    {
+      "id": "E06",
+      "title": "Furnished apartment in Empire Royal City",
+      "city": "Erbil",
+      "project": "Empire Royal City",
+      "price": {
+        "amount": 130000,
+        "symbol": "$",
+        "iso": null,
+        "verified": false
+      },
+      "areaM2": 175,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "sourceName": "Paya",
+      "sourceUrl": "https://paya-realestate.com/en/properties/furnished-apartment-sale-175-sqm-empire-royal-city-76228",
+      "lastSeenAt": "2026-11-28",
+      "stage": "research",
+      "availability": "unverified",
+      "researchOnly": true
+    },
+    {
+      "id": "OC02",
+      "title": "Apartment in Qaiwan Heights",
+      "city": "Sulaymaniyah",
+      "project": "Qaiwan Heights",
+      "price": {
+        "amount": 150000,
+        "symbol": "USD",
+        "iso": "USD",
+        "verified": false
+      },
+      "areaM2": 220,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "sourceName": "Homele",
+      "sourceUrl": "https://homele.com/properties/modern-3-bed-apartment-in-sulaymaniyah-77195",
+      "lastSeenAt": "2026-11-28",
+      "stage": "research",
+      "availability": "unverified",
+      "researchOnly": true
+    },
+    {
+      "id": "OC03",
+      "title": "Apartment in Dli Shar",
+      "city": "Sulaymaniyah",
+      "project": "Dli Shar",
+      "price": {
+        "amount": 190000,
+        "symbol": "$",
+        "iso": null,
+        "verified": false
+      },
+      "areaM2": 250,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "sourceName": "Davar",
+      "sourceUrl": "https://davarmulk.com/property/250-sqm-apartment-for-sale-in-dli-shar-project-d-1210",
+      "lastSeenAt": "2026-11-28",
+      "stage": "research",
+      "availability": "unverified",
+      "researchOnly": true
+    },
+    {
+      "id": "OC04",
+      "title": "Apartment in French Village 1",
+      "city": "Duhok",
+      "project": "French Village 1",
+      "price": {
+        "amount": 125000,
+        "symbol": "USD",
+        "iso": "USD",
+        "verified": false
+      },
+      "areaM2": 160,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "sourceName": "Homele",
+      "sourceUrl": "https://homele.com/properties/shk-31-93786",
+      "lastSeenAt": "2026-11-28",
+      "stage": "research",
+      "availability": "unverified",
+      "researchOnly": true
+    },
+    {
+      "id": "OC06",
+      "title": "Apartment in Bira Twin Towers",
+      "city": "Duhok",
+      "project": "Bira Twin Towers",
+      "price": {
+        "amount": 120890,
+        "symbol": "$",
+        "iso": null,
+        "verified": false
+      },
+      "areaM2": 157,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "sourceName": "Paya",
+      "sourceUrl": "https://paya-realestate.com/en/properties/apartment-sale-157-sqm-bira-twin-towers-71896",
+      "lastSeenAt": "2026-11-28",
+      "stage": "research",
+      "availability": "unverified",
+      "researchOnly": true
+    }
+  ]
+}
