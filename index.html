@@ -10,7 +10,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;600;700&family=Instrument+Serif:ital@0;1&family=Noto+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
   <link rel="stylesheet" href="./portal.css" />
+  <script defer src="./portal-extras.js"></script>
   <script defer src="./portal.js"></script>
 </head>
 <body>
@@ -18,12 +20,51 @@
   <header class="header" id="top">
     <div class="header-inner">
       <a class="brand" href="./" aria-label="Property Kurdistan, homepage"><span class="brand-symbol">P<span>.</span></span><span class="brand-copy"><strong>PROPERTY<span class="brand-tld">.KRD</span></strong><small>THE KURDISTAN PROPERTY INDEX</small></span></a>
-      <nav class="desktop-nav" aria-label="Primary navigation"><a href="./#explore" id="nav-discover">Discover homes</a><a href="./?city=Erbil#explore">Erbil</a><a href="./?city=Sulaymaniyah#explore">Sulaymaniyah</a><a href="./?city=Duhok#explore">Duhok</a></nav>
-      <div class="header-end"><button class="saved-nav" type="button" id="saved-header" aria-label="View saved homes"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M20.8 4.9c-2.3-2.4-6.2-1.8-8.8.9-2.6-2.7-6.5-3.3-8.8-.9-2.4 2.5-1.6 6.3.7 8.7L12 21l8.1-7.4c2.3-2.4 3.1-6.2.7-8.7z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg><span id="saved-label">Saved</span><em id="saved-count">0</em></button><select id="language" aria-label="Interface language"><option value="en">EN</option><option value="ar">عربي</option><option value="ku">کوردی</option></select><button class="mobile-menu" type="button" id="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button></div>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+  <a href="./#explore" id="nav-discover" data-nav-text="properties">Properties</a>
+  <details class="nav-dropdown"><summary data-nav-text="cities">Cities</summary>
+    <div class="nav-popover">
+      <div class="nav-popover-title">KURDISTAN REGION</div>
+      <a href="./?city=Erbil#explore">Erbil <span>↗</span></a>
+      <a href="./?city=Sulaymaniyah#explore">Sulaymaniyah <span>↗</span></a>
+      <a href="./?city=Duhok#explore">Duhok <span>↗</span></a>
+      <a href="./?view=map" data-nav-text="map">Map search</a>
     </div>
-    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden><a href="./#explore">Discover homes</a><a href="./?city=Erbil#explore">Erbil</a><a href="./?city=Sulaymaniyah#explore">Sulaymaniyah</a><a href="./?city=Duhok#explore">Duhok</a></nav>
+  </details>
+  <a href="./?view=developments" data-nav-text="developments">Developments</a>
+  <a href="./?view=map" data-nav-text="map">Map search</a>
+  <a href="./?view=finance" data-nav-text="finance">Financing</a>
+  <a href="./?view=guides" data-nav-text="guides">Area guides</a>
+  <details class="nav-dropdown"><summary data-nav-text="more">More</summary>
+    <div class="nav-popover nav-popover-end">
+      <a href="./?view=saved" data-nav-text="savedSearches">Saved searches</a>
+      <a href="./?view=rentals" data-nav-text="rentals">Rentals · research</a>
+      <a href="./?view=professionals" data-nav-text="professionals">For professionals</a>
+      <a href="./#method-section">About our research</a>
+    </div>
+  </details>
+</nav>
+      <div class="header-end"><button class="saved-nav" type="button" id="saved-header" aria-label="View saved homes"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M20.8 4.9c-2.3-2.4-6.2-1.8-8.8.9-2.6-2.7-6.5-3.3-8.8-.9-2.4 2.5-1.6 6.3.7 8.7L12 21l8.1-7.4c2.3-2.4 3.1-6.2.7-8.7z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg><span id="saved-label">Saved</span><em id="saved-count">0</em></button><a class="header-pro-link" href="./?view=professionals" data-nav-text="professionals">For professionals</a><select id="language" aria-label="Interface language"><option value="en">EN</option><option value="ar">عربي</option><option value="ku">کوردی</option></select><button class="mobile-menu" type="button" id="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button></div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+  <span class="mobile-menu-group">EXPLORE PROPERTIES</span>
+  <a href="./#explore" data-nav-text="properties">Properties</a>
+  <a href="./?view=developments" data-nav-text="developments">Developments</a>
+  <a href="./?view=map" data-nav-text="map">Map search</a>
+  <span class="mobile-menu-group">KURDISTAN REGION</span>
+  <a href="./?city=Erbil#explore">Erbil</a>
+  <a href="./?city=Sulaymaniyah#explore">Sulaymaniyah</a>
+  <a href="./?city=Duhok#explore">Duhok</a>
+  <span class="mobile-menu-group">SERVICES & RESEARCH</span>
+  <a href="./?view=finance" data-nav-text="finance">Financing</a>
+  <a href="./?view=guides" data-nav-text="guides">Area guides</a>
+  <a href="./?view=saved" data-nav-text="savedSearches">Saved searches</a>
+  <a href="./?view=rentals" data-nav-text="rentals">Rentals · research</a>
+  <a href="./?view=professionals" data-nav-text="professionals">For professionals</a>
+  <a href="./#method-section">About this index</a>
+</nav><div class="menu-backdrop" id="menu-backdrop" hidden></div>
   </header>
   <main id="app" aria-live="off"><div class="loading"><div class="loading-line"></div><p>Discovering Kurdistan's homes…</p></div></main>
-  <footer class="footer" id="method"><div class="footer-top"><div><a class="footer-logo" href="./">PROPERTY<span>.KRD</span></a><p>An independent property research index.<br />Built with care for the Kurdistan Region.</p></div><div class="footer-column"><small>EXPLORE</small><a href="./?city=Erbil#explore">Erbil</a><a href="./?city=Sulaymaniyah#explore">Sulaymaniyah</a><a href="./?city=Duhok#explore">Duhok</a></div><div class="footer-column"><small>INFORMATION</small><a href="./#method-section">About our research</a><a href="./#explore">Browse the index</a><a href="https://unsplash.com/license" target="_blank" rel="noopener noreferrer">Photography licence ↗</a></div></div><div class="footer-bottom"><span>© 2026 PROPERTY.KRD / 10x Media Oy</span><span>Independent research · Not a brokerage · No live enquiries</span></div></footer>
+  <footer class="footer" id="method"><div class="footer-top"><div><a class="footer-logo" href="./">PROPERTY<span>.KRD</span></a><p>An independent property research index.<br />Built with care for the Kurdistan Region.</p></div><div class="footer-column"><small>EXPLORE</small><a href="./#explore">Properties for sale</a><a href="./?view=developments">Developments</a><a href="./?view=map">City map</a><a href="./?view=guides">Area guides</a></div><div class="footer-column"><small>INFORMATION</small><a href="./#method-section">About our research</a><a href="./?view=finance">Financing information</a><a href="./?view=professionals">For professionals</a><a href="./?view=saved">Saved searches</a><a href="./#explore">Browse the index</a><a href="https://unsplash.com/license" target="_blank" rel="noopener noreferrer">Photography licence ↗</a></div></div><div class="footer-bottom"><span>© 2026 PROPERTY.KRD / 10x Media Oy</span><span>Independent research · Not a brokerage · No live enquiries</span></div></footer>
 </body>
 </html>
