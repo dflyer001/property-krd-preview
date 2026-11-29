@@ -2,28 +2,28 @@
 <html lang="en" dir="ltr">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="robots" content="noindex,nofollow" />
-  <meta name="color-scheme" content="light" />
-  <meta name="description" content="Public review-only PROPERTY.KRD research preview — no verified listings or live enquiries." />
-  <title>PROPERTY.KRD — The Kurdistan Collection</title>
+  <meta name="theme-color" content="#f5f2ec" />
+  <meta name="description" content="PROPERTY.KRD — a curated research index of apartments for sale in Kurdistan. Preview listings are not verified available." />
+  <title>PROPERTY.KRD — The Kurdistan Property Index</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;600;700&family=Instrument+Serif:ital@0;1&family=Noto+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./portal.css" />
   <script defer src="./portal.js"></script>
 </head>
 <body>
-  <div class="preview-banner"><span class="banner-dot"></span><strong>PRIVATE RESEARCH PREVIEW</strong><span>Listings are not verified as currently available. Visuals are illustrations, not property photos.</span></div>
-  <header class="site-header">
+  <div class="research-notice" role="note"><span class="notice-mark"></span><strong>RESEARCH EDITION</strong><span class="notice-text">Listings are not verified as available. Images are editorial photographs, not photos of the advertised apartments.</span><a class="notice-link" href="#method">About this preview <span aria-hidden="true">↗</span></a></div>
+  <header class="header" id="top">
     <div class="header-inner">
-      <a class="brand" href="./" aria-label="Property Kurdistan homepage"><span>PROPERTY<span class="brand-period">.</span>KRD</span><small>CURATED REAL ESTATE</small></a>
-      <nav class="main-nav" aria-label="Main navigation">
-        <a href="./" id="nav-explore">Explore homes</a>
-        <a href="./#collection" id="nav-collection">The collection</a>
-        <a href="./#how-it-works" id="nav-about">Our approach</a>
-      </nav>
-      <div class="header-actions"><select id="language" aria-label="Interface language"><option value="en">EN</option><option value="ar">العربية</option><option value="ku">سۆرانی</option></select><span class="control-link" aria-label="Read only preview">Read-only preview</span></div>
+      <a class="brand" href="./" aria-label="Property Kurdistan, homepage"><span class="brand-symbol">P<span>.</span></span><span class="brand-copy"><strong>PROPERTY<span class="brand-tld">.KRD</span></strong><small>THE KURDISTAN PROPERTY INDEX</small></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation"><a href="./#explore" id="nav-discover">Discover homes</a><a href="./?city=Erbil#explore">Erbil</a><a href="./?city=Sulaymaniyah#explore">Sulaymaniyah</a><a href="./?city=Duhok#explore">Duhok</a></nav>
+      <div class="header-end"><button class="saved-nav" type="button" id="saved-header" aria-label="View saved homes"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M20.8 4.9c-2.3-2.4-6.2-1.8-8.8.9-2.6-2.7-6.5-3.3-8.8-.9-2.4 2.5-1.6 6.3.7 8.7L12 21l8.1-7.4c2.3-2.4 3.1-6.2.7-8.7z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg><span id="saved-label">Saved</span><em id="saved-count">0</em></button><select id="language" aria-label="Interface language"><option value="en">EN</option><option value="ar">عربي</option><option value="ku">کوردی</option></select><button class="mobile-menu" type="button" id="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button></div>
     </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden><a href="./#explore">Discover homes</a><a href="./?city=Erbil#explore">Erbil</a><a href="./?city=Sulaymaniyah#explore">Sulaymaniyah</a><a href="./?city=Duhok#explore">Duhok</a></nav>
   </header>
-  <main id="app"><section class="skeleton" role="status">Loading property research preview…</section></main>
-  <footer class="site-footer"><div class="footer-inner"><div class="footer-brand">PROPERTY<span>.</span>KRD <small>by 10x Media Oy</small></div><p>A research-led property and finance concept for Kurdistan. This preview cannot contact agents or lenders.</p><div><span>Research preview · no live enquiries</span></div></div></footer>
+  <main id="app" aria-live="off"><div class="loading"><div class="loading-line"></div><p>Discovering Kurdistan's homes…</p></div></main>
+  <footer class="footer" id="method"><div class="footer-top"><div><a class="footer-logo" href="./">PROPERTY<span>.KRD</span></a><p>An independent property research index.<br />Built with care for the Kurdistan Region.</p></div><div class="footer-column"><small>EXPLORE</small><a href="./?city=Erbil#explore">Erbil</a><a href="./?city=Sulaymaniyah#explore">Sulaymaniyah</a><a href="./?city=Duhok#explore">Duhok</a></div><div class="footer-column"><small>INFORMATION</small><a href="./#method-section">About our research</a><a href="./#explore">Browse the index</a><a href="https://unsplash.com/license" target="_blank" rel="noopener noreferrer">Photography licence ↗</a></div></div><div class="footer-bottom"><span>© 2026 PROPERTY.KRD / 10x Media Oy</span><span>Independent research · Not a brokerage · No live enquiries</span></div></footer>
 </body>
 </html>
